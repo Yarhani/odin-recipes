@@ -33,15 +33,20 @@ ul {
 }
 
 button {
-    display: block;
-    margin: 0 auto;
+    margin: 5px;
     border-width: 5px;
     padding: 4px;
     border-color: darkolivegreen;
     background-color: darkslategrey;
 }
 
-a {
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+}
+
+button a {
+    text-decoration: none;
     color: whitesmoke;
     font-weight: bold;
 }
@@ -74,7 +79,7 @@ a {
 .notes {
     width: 100%;
     box-sizing: border-box;
-    padding: 10px;
+    padding: 20px;
     border: 5px dashed darkred;
     margin: 20px 0px;
     background-color: rgba(220, 220, 220, 0.75);
