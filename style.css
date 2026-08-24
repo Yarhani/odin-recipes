@@ -58,8 +58,16 @@ a {
 }
 
 .recipe-img {
+    border: 5px dashed darkgoldenrod;
+    box-sizing: border-box;
+    display: block;
+    margin: 20px auto;
+    width: 300;
+    height: 226.270;
+    background-color: rgba(220, 220, 220, 0.75);
 }
 
+.description,
 .ingredients,
 .equipment,
 .steps,
